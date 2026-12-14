@@ -39,8 +39,8 @@ modules:
         dest-filename: rocketchat.deb
         only-arches:
           - x86_64
-        url: https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.19.5/rocketchat-4.19.5-linux-amd64.deb
-        sha256: 0ea31001c87051d3404be61b37657fb2b2aa2fa74e4a78c0cbb8eb7dabd1518e
+        url: https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.20.0/rocketchat-4.20.0-linux-amd64.deb
+        sha256: 05c0b0a77a33efe7f43bf8cd7616a78eaaa80e1af2ca92043e05dd16b471b5e4
         x-checker-data:
           type: json
           url: https://api.github.com/repos/RocketChat/Rocket.Chat.Electron/releases/latest
